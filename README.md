@@ -1,6 +1,6 @@
 <img src="./profile-banner.svg" alt="Mehmet Kerem Keskin — Engineering Manager" width="100%">
 
-I’m an engineering manager with an iOS background and **14+ years in software development**, including **6+ years in engineering leadership**. I’ve led mobile, backend, and QA teams in quick commerce, fintech, and consumer apps. I care about coaching engineers, giving teams clear ownership, and making room for them to experiment and learn.
+I’m an engineering manager with an iOS background and **14+ years in software development**, including **6+ years in engineering leadership**. I’ve led mobile, backend, and QA teams in quick commerce, e-commerce, fintech, and consumer apps. I care about coaching engineers, giving teams clear ownership, and making room for them to experiment and learn.
 
 [LinkedIn](https://www.linkedin.com/in/mkeremkeskin/) · [Medium](https://medium.com/@mkeremkeskin) · [Stack Overflow](https://stackoverflow.com/users/697467/mkeremkeskin)
 
@@ -17,7 +17,7 @@ I’m an engineering manager with an iOS background and **14+ years in software 
     </tr>
     <tr>
       <td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Delivery_Hero_logo.svg" alt="Delivery Hero" width="92"><br><img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Yemeksepeti_logo.svg" alt="Yemeksepeti" width="92"></td>
-      <td><strong>Delivery Hero / Yemeksepeti</strong> · Engineering Manager / iOS Tech Lead · 2021–2023<br>Led iOS architecture and CI/CD during Yemeksepeti’s migration to Delivery Hero’s global platform. Stepped into engineering management and led a cross-functional squad, coordinating with teams in Istanbul, Singapore, and Berlin.</td>
+      <td><strong>Delivery Hero / Yemeksepeti</strong> · Engineering Manager · 2021–2023<br>Led iOS architecture and CI/CD during Yemeksepeti’s migration to Delivery Hero’s global platform. Stepped into engineering management and led a cross-functional squad, coordinating with teams in Istanbul, Singapore, and Berlin.</td>
     </tr>
     <tr>
       <td align="center"><img src="https://www.plusminusone.co/apple-icon?5bc9ab54f7d53182" alt="PlusMinusOne" width="58"></td>
