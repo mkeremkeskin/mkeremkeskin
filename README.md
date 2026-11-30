@@ -48,21 +48,21 @@ I’m an engineering manager with an iOS background and **14+ years in software 
   <tr>
     <td width="50%" valign="top">
       <p><strong>People &amp; Leadership</strong></p>
-      <p><code>Leadership</code> <code>People Management</code> <code>Mentoring</code> <code>Coaching</code> <code>Hiring</code> <code>Onboarding</code> <code>Stakeholder Management</code> <code>Conflict Management</code> <code>Cross-team Collaboration</code></p>
+      <p><code>Leadership</code> <code>People&nbsp;Management</code> <code>Mentoring</code> <code>Coaching</code> <code>Hiring</code> <code>Onboarding</code> <code>Stakeholder&nbsp;Management</code> <code>Conflict&nbsp;Management</code> <code>Cross-team&nbsp;Collaboration</code></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>Software &amp; Architecture</strong></p>
-      <p><code>iOS Development</code> <code>Android Development</code> <code>Backend Development</code> <code>Swift</code> <code>Node.js</code> <code>Microservices</code> <code>Kafka</code> <code>MongoDB</code> <code>Architecture</code></p>
+      <p><code>iOS&nbsp;Development</code> <code>Android&nbsp;Development</code> <code>Backend&nbsp;Development</code> <code>Swift</code> <code>Node.js</code> <code>Microservices</code> <code>Kafka</code> <code>MongoDB</code> <code>Architecture</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>Delivery &amp; Operations</strong></p>
-      <p><code>Agile / Scrum</code> <code>Kanban</code> <code>OKR / KPI</code> <code>SDLC</code> <code>Release Management</code> <code>Cost Management</code></p>
+      <p><code>Agile&nbsp;/&nbsp;Scrum</code> <code>Kanban</code> <code>OKR&nbsp;/&nbsp;KPI</code> <code>SDLC</code> <code>Release&nbsp;Management</code> <code>Cost&nbsp;Management</code></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>Engineering Practices</strong></p>
-      <p><code>CI/CD</code> <code>System Monitoring</code> <code>Code Review</code> <code>Git</code> <code>AI Utilization</code></p>
+      <p><code>CI/CD</code> <code>System&nbsp;Monitoring</code> <code>Code&nbsp;Review</code> <code>Git</code> <code>AI&nbsp;Utilization</code></p>
     </td>
   </tr>
 </table>
