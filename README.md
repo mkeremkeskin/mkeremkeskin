@@ -2,8 +2,6 @@
 
 I’m an engineering manager with an iOS background and **14+ years in software development**, including **6+ years in engineering leadership**. I’ve led mobile, backend, and QA teams in quick commerce, e-commerce, fintech, and consumer apps. I care about coaching engineers, giving teams clear ownership, and making room for them to experiment and learn.
 
-My technical background spans **Swift and iOS development**, **Node.js microservices**, **Kafka**, and **MongoDB**.
-
 [LinkedIn](https://www.linkedin.com/in/mkeremkeskin/) · [Medium](https://medium.com/@mkeremkeskin) · [Stack Overflow](https://stackoverflow.com/users/697467/mkeremkeskin)
 
 ## Career highlights
@@ -42,6 +40,31 @@ My technical background spans **Swift and iOS development**, **Node.js microserv
       <td><strong>Foreks</strong> · Mobile Software Developer · 2012–2014<br>Built more than 20 iOS and Android apps for banking, fintech, and media clients.</td>
     </tr>
   </tbody>
+</table>
+
+## Skills
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>People &amp; Leadership</strong></p>
+      <p><code>Leadership</code> <code>People Management</code> <code>Mentoring</code> <code>Coaching</code> <code>Hiring</code> <code>Onboarding</code> <code>Stakeholder Management</code> <code>Conflict Management</code> <code>Cross-team Collaboration</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Software &amp; Architecture</strong></p>
+      <p><code>iOS Development</code> <code>Android Development</code> <code>Backend Development</code> <code>Swift</code> <code>Node.js</code> <code>Microservices</code> <code>Kafka</code> <code>MongoDB</code> <code>Architecture</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Delivery &amp; Operations</strong></p>
+      <p><code>Agile / Scrum</code> <code>Kanban</code> <code>OKR / KPI</code> <code>SDLC</code> <code>Release Management</code> <code>Cost Management</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Engineering Practices</strong></p>
+      <p><code>CI/CD</code> <code>System Monitoring</code> <code>Code Review</code> <code>Git</code> <code>AI Utilization</code></p>
+    </td>
+  </tr>
 </table>
 
 ## Projects on GitHub
