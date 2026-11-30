@@ -2,6 +2,8 @@
 
 I’m an engineering manager with an iOS background and **14+ years in software development**, including **6+ years in engineering leadership**. I’ve led mobile, backend, and QA teams in quick commerce, e-commerce, fintech, and consumer apps. I care about coaching engineers, giving teams clear ownership, and making room for them to experiment and learn.
 
+My technical background spans **Swift and iOS development**, **Node.js microservices**, **Kafka**, and **MongoDB**.
+
 [LinkedIn](https://www.linkedin.com/in/mkeremkeskin/) · [Medium](https://medium.com/@mkeremkeskin) · [Stack Overflow](https://stackoverflow.com/users/697467/mkeremkeskin)
 
 ## Career highlights
@@ -13,11 +15,11 @@ I’m an engineering manager with an iOS background and **14+ years in software 
   <tbody>
     <tr>
       <td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Getir_logo.png" alt="Getir" width="58"></td>
-      <td><strong>Getir</strong> · Engineering Manager · 2024–2026<br>Led Core Services and Onboarding Experience, two squads spanning iOS, Android, backend, and QA. Owned core user services, onboarding, and the experimentation platform, and drove cost and performance improvements across high-traffic services.</td>
+      <td><strong>Getir</strong> · Engineering Manager · 2024–2026<br>Led Core Services and Onboarding Experience, two squads spanning iOS, Android, backend, and QA. Owned core user services, onboarding, and the A/B testing and segmentation platform. Set OKRs and KPIs with product managers and drove cost and performance improvements across high-traffic services.</td>
     </tr>
     <tr>
       <td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Delivery_Hero_logo.svg" alt="Delivery Hero" width="92"><br><img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Yemeksepeti_logo.svg" alt="Yemeksepeti" width="92"></td>
-      <td><strong>Delivery Hero / Yemeksepeti</strong> · Engineering Manager · 2021–2023<br>Led iOS architecture and CI/CD during Yemeksepeti’s migration to Delivery Hero’s global platform. Stepped into engineering management and led a cross-functional squad, coordinating with teams in Istanbul, Singapore, and Berlin.</td>
+      <td><strong>Delivery Hero / Yemeksepeti</strong> · Engineering Manager · 2021–2023<br>Led iOS architecture and CI/CD during Yemeksepeti’s migration to Delivery Hero’s global platform. Stepped into engineering management and led a cross-functional squad, aligning teams in Istanbul, Singapore, and Berlin on scope and handovers.</td>
     </tr>
     <tr>
       <td align="center"><img src="https://www.plusminusone.co/apple-icon?5bc9ab54f7d53182" alt="PlusMinusOne" width="58"></td>
@@ -25,7 +27,7 @@ I’m an engineering manager with an iOS background and **14+ years in software 
     </tr>
     <tr>
       <td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Trendyol_logo.svg" alt="Trendyol" width="92"></td>
-      <td><strong>Trendyol</strong> · Senior iOS Developer · 2018–2020<br>Owned Dolap’s iOS app, from feature development to release and performance work. Helped modularize Trendyol’s super app.</td>
+      <td><strong>Trendyol</strong> · Senior iOS Developer · 2018–2020<br>Owned Dolap’s iOS app, from feature development through release management and performance optimization. Helped modularize Trendyol’s super app.</td>
     </tr>
     <tr>
       <td align="center"><img src="https://cdn.brandfetch.io/id3C-jSzsi/w/305/h/305/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&amp;t=1791576068420" alt="OpenPayd" width="58"></td>
