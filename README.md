@@ -1,6 +1,6 @@
 <img src="./profile-banner.svg" alt="Mehmet Kerem Keskin — Engineering Manager" width="100%">
 
-I’m an engineering manager with an iOS background and **14+ years in software development**, including **6+ years in engineering leadership**. I’ve led mobile, backend, and QA teams in quick commerce, e-commerce, fintech, and consumer apps. I care about coaching engineers, giving teams clear ownership, and making room for them to experiment and learn.
+I’m an engineering manager and **14+ years in software development**, including **6+ years in engineering leadership**. I’ve led mobile, backend, and QA teams in quick commerce, e-commerce, fintech, and consumer apps. I care about coaching engineers, giving teams clear ownership, and making room for them to experiment and learn.
 
 [LinkedIn](https://www.linkedin.com/in/mkeremkeskin/) · [Medium](https://medium.com/@mkeremkeskin) · [Stack Overflow](https://stackoverflow.com/users/697467/mkeremkeskin)
 
