@@ -16,7 +16,7 @@ I’m an engineering manager with an iOS background and **14+ years in software 
       <td><strong>Getir</strong> · Engineering Manager · 2024–2026<br>Led Core Services and Onboarding Experience, two squads spanning iOS, Android, backend, and QA. Owned core user services, onboarding, and the experimentation platform, and drove cost and performance improvements across high-traffic services.</td>
     </tr>
     <tr>
-      <td align="center"><img src="https://www.deliveryhero.com/wp-content/uploads/2026/03/Red-Logo-900x474.webp" alt="Delivery Hero" width="92"><br><img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Yemeksepeti_logo.svg" alt="Yemeksepeti" width="92"></td>
+      <td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Delivery_Hero_logo.svg" alt="Delivery Hero" width="92"><br><img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Yemeksepeti_logo.svg" alt="Yemeksepeti" width="92"></td>
       <td><strong>Delivery Hero / Yemeksepeti</strong> · Engineering Manager / iOS Tech Lead · 2021–2023<br>Led iOS architecture and CI/CD during Yemeksepeti’s migration to Delivery Hero’s global platform. Stepped into engineering management and led a cross-functional squad, coordinating with teams in Istanbul, Singapore, and Berlin.</td>
     </tr>
     <tr>
